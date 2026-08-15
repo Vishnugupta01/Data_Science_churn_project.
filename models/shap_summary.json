@@ -1,0 +1,194 @@
+{
+  "feature_names": [
+    "cat__gender_Female",
+    "cat__gender_Male",
+    "cat__Partner_No",
+    "cat__Partner_Yes",
+    "cat__Dependents_No",
+    "cat__Dependents_Yes",
+    "cat__PhoneService_No",
+    "cat__PhoneService_Yes",
+    "cat__MultipleLines_No",
+    "cat__MultipleLines_No phone service",
+    "cat__MultipleLines_Yes",
+    "cat__InternetService_DSL",
+    "cat__InternetService_Fiber optic",
+    "cat__InternetService_No",
+    "cat__OnlineSecurity_No",
+    "cat__OnlineSecurity_No internet service",
+    "cat__OnlineSecurity_Yes",
+    "cat__OnlineBackup_No",
+    "cat__OnlineBackup_No internet service",
+    "cat__OnlineBackup_Yes",
+    "cat__DeviceProtection_No",
+    "cat__DeviceProtection_No internet service",
+    "cat__DeviceProtection_Yes",
+    "cat__TechSupport_No",
+    "cat__TechSupport_No internet service",
+    "cat__TechSupport_Yes",
+    "cat__StreamingTV_No",
+    "cat__StreamingTV_No internet service",
+    "cat__StreamingTV_Yes",
+    "cat__StreamingMovies_No",
+    "cat__StreamingMovies_No internet service",
+    "cat__StreamingMovies_Yes",
+    "cat__Contract_Month-to-month",
+    "cat__Contract_One year",
+    "cat__Contract_Two year",
+    "cat__PaperlessBilling_No",
+    "cat__PaperlessBilling_Yes",
+    "cat__PaymentMethod_Bank transfer (automatic)",
+    "cat__PaymentMethod_Credit card (automatic)",
+    "cat__PaymentMethod_Electronic check",
+    "cat__PaymentMethod_Mailed check",
+    "cat__tenure_bucket_0-12",
+    "cat__tenure_bucket_12-24",
+    "cat__tenure_bucket_24-48",
+    "cat__tenure_bucket_48-60",
+    "cat__tenure_bucket_60+",
+    "num__SeniorCitizen",
+    "num__tenure",
+    "num__MonthlyCharges",
+    "num__TotalCharges",
+    "num__num_addon_services",
+    "num__has_internet",
+    "num__has_phone_and_internet",
+    "num__is_fiber",
+    "num__is_month_to_month",
+    "num__is_two_year_contract",
+    "num__fiber_x_month_to_month",
+    "num__senior_x_month_to_month",
+    "num__electronic_check_x_month_to_month",
+    "num__contract_x_monthly",
+    "num__tenure_x_monthly",
+    "num__avg_charge_per_month",
+    "num__is_automatic_payment"
+  ],
+  "mean_abs_shap": [
+    0.03139573708176613,
+    0.007218944374471903,
+    0.01998654194176197,
+    0.007936124689877033,
+    0.04713261127471924,
+    0.010929812677204609,
+    0.0208122581243515,
+    0.0038854372687637806,
+    0.13066984713077545,
+    0.0,
+    0.013176367618143559,
+    0.014671527780592442,
+    0.17837518453598022,
+    0.0017178599955514073,
+    0.24531075358390808,
+    0.0,
+    0.008982416242361069,
+    0.056058548390865326,
+    0.0,
+    0.011215602047741413,
+    0.008577937260270119,
+    0.0,
+    0.00627461913973093,
+    0.16342240571975708,
+    0.0,
+    0.0159416813403368,
+    0.028930453583598137,
+    0.0,
+    0.04458121210336685,
+    0.013665798120200634,
+    0.0,
+    0.057140495628118515,
+    0.3962491452693939,
+    0.04988083988428116,
+    0.09922007471323013,
+    0.1068197637796402,
+    0.022830719128251076,
+    0.01863718591630459,
+    0.013111746869981289,
+    0.11470956355333328,
+    0.03891708329319954,
+    0.038117751479148865,
+    0.0074515496380627155,
+    0.007612144574522972,
+    0.014264323748648167,
+    0.0010840813629329205,
+    0.01914205215871334,
+    0.3880848288536072,
+    0.18948203325271606,
+    0.1837625801563263,
+    0.02957419492304325,
+    0.0,
+    0.0007634140783920884,
+    0.01657010056078434,
+    0.08548658341169357,
+    0.01992633379995823,
+    0.06461819261312485,
+    0.03996880352497101,
+    0.04601701349020004,
+    0.2853417694568634,
+    0.12307959049940109,
+    0.22791920602321625,
+    0.0240863636136055
+  ],
+  "top_features": [
+    {
+      "feature": "cat__Contract_Month-to-month",
+      "mean_abs_shap": 0.396249
+    },
+    {
+      "feature": "num__tenure",
+      "mean_abs_shap": 0.388085
+    },
+    {
+      "feature": "num__contract_x_monthly",
+      "mean_abs_shap": 0.285342
+    },
+    {
+      "feature": "cat__OnlineSecurity_No",
+      "mean_abs_shap": 0.245311
+    },
+    {
+      "feature": "num__avg_charge_per_month",
+      "mean_abs_shap": 0.227919
+    },
+    {
+      "feature": "num__MonthlyCharges",
+      "mean_abs_shap": 0.189482
+    },
+    {
+      "feature": "num__TotalCharges",
+      "mean_abs_shap": 0.183763
+    },
+    {
+      "feature": "cat__InternetService_Fiber optic",
+      "mean_abs_shap": 0.178375
+    },
+    {
+      "feature": "cat__TechSupport_No",
+      "mean_abs_shap": 0.163422
+    },
+    {
+      "feature": "cat__MultipleLines_No",
+      "mean_abs_shap": 0.13067
+    },
+    {
+      "feature": "num__tenure_x_monthly",
+      "mean_abs_shap": 0.12308
+    },
+    {
+      "feature": "cat__PaymentMethod_Electronic check",
+      "mean_abs_shap": 0.11471
+    },
+    {
+      "feature": "cat__PaperlessBilling_No",
+      "mean_abs_shap": 0.10682
+    },
+    {
+      "feature": "cat__Contract_Two year",
+      "mean_abs_shap": 0.09922
+    },
+    {
+      "feature": "num__is_month_to_month",
+      "mean_abs_shap": 0.085487
+    }
+  ]
+}

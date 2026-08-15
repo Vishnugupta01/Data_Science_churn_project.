@@ -1,0 +1,4 @@
+{
+  "name": "telco-churn",
+  "install": "./scripts/cloud-agent-install.sh"
+}
