@@ -1,5 +1,6 @@
 {
   "name": "Data Science Churn Project",
+  "snapshot": "snapshot-20260815-a6b96b1b-0915-403a-8666-2d31e55e3659",
   "install": "./scripts/cloud-agent-install.sh",
   "terminals": [
     {
