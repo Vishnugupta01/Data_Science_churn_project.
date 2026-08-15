@@ -1,0 +1,18 @@
+{
+  "name": "Data Science Churn Project",
+  "snapshot": "snapshot-20260815-a6b96b1b-0915-403a-8666-2d31e55e3659",
+  "install": "./scripts/cloud-agent-install.sh",
+  "terminals": [
+    {
+      "name": "jupyter",
+      "command": "jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --NotebookApp.token='' --NotebookApp.password=''",
+      "description": "Jupyter Lab for interactive data science and notebook exploration"
+    }
+  ],
+  "ports": [
+    {
+      "name": "jupyter",
+      "port": 8888
+    }
+  ]
+}
