@@ -2,10 +2,6 @@
 
 Production-style churn model on the IBM Telco Customer Churn dataset: feature engineering, imbalanced classification, SHAP explanations, FastAPI `/predict`, Docker, and free-tier deploy.
 
-## Resume bullet
-
-> Built a telco churn/CLV model (XGBoost, test ROC-AUC **0.841**, PR-AUC **0.656**) and deployed it as a live FastAPI `/predict` API that flags high-risk customers (F2 threshold recall **0.93**) and estimates 12-month revenue at risk — typically month-to-month fiber users in the first year, before long-tenure loyalty shows up.
-
 ## What the model does (business)
 
 A telecom company loses money when a customer leaves. Accuracy is a bad score here because ~73% of customers stay. The useful output is:
